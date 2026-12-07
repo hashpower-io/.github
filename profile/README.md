@@ -8,5 +8,4 @@ Visit [hashpower.io](https://hashpower.io), explore the [Hashprice Terminal](htt
 
 hashpower-io contributors
 
-**Contact**  
-[devs@hashpower.io](mailto:devs@hashpower.io)
+**Contact:** [sign up for launch updates](https://hashpower.io/#signup) or check [system status](https://hashpower.io/status/).
